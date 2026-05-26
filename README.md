@@ -1,4 +1,5 @@
 Sentiment Analysis Using BERT
+
 Project Description
 
 This project implements a Sentiment Analysis system using BERT (Bidirectional Encoder Representations from Transformers) for classifying movie reviews as positive or negative. The project uses TensorFlow and Hugging Face Transformers to perform Natural Language Processing (NLP) on the IMDB movie review dataset.
